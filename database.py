@@ -15,7 +15,7 @@ def init_db():
         )
         ''')
 
-def insert_checklist(data):
+def insert_checklist_data(data):
     with sqlite3.connect('fleet.db') as conn:
         conn.execute('''
         INSERT INTO checklists (vehicle, driver, week, odo_start, odo_end, issues, status)
